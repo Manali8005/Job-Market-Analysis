@@ -1,0 +1,9 @@
+Insight 1: Data Science roles in IT and Finance offer the highest salaries.
+
+Insight 2: States such as California and New York have both high demand and pay.
+
+Insight 3: Master’s and PhD degrees correlate with higher average salaries.
+
+Insight 4: Python and SQL are the most demanded technical skills.
+
+Recommendation: Companies should focus recruitment in top states and upskill employees in Python/SQL to match market trends.
